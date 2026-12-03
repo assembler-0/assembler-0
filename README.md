@@ -3,85 +3,24 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=32&pause=1000&color=00FFFF&background=1A1A2E00&center=true&vCenter=true&width=600&lines=▲+assembler-0+▲" alt="Cyberpunk" />
 </div>
 
-## 🚀 About Me
+## About Me
 
-- 🔭 Currently working on **CPU stress testing tools** and **performance optimization**
-- 🌱 Learning **SYCL**, **parallel computing**, and **low-level optimization**
-- 💻 Passionate about **C++**, **system programming**, and **high-performance computing**
-- 🎯 Goal: Building tools that push hardware to its limits
+- I love hardware (the obscure it is the better)
+- I love operating systems
+- I love designing systems
 
-## 🛠️ Tech Stack
+## Tech stack
 
 ### Languages
+![Rust](https://img.shields.io/badge/Rust-%23D34516.svg?style=for-the-badge&logo=Rust&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-%23ED8B00.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A8?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Shell](https://img.shields.io/badge/Shell-%2300800.svg?style=for-the-badge&logo=shell&logoColor=white)
 
-### Frameworks & Libraries
-![OpenMP](https://img.shields.io/badge/OpenMP-%23316192.svg?style=for-the-badge&logo=openmp&logoColor=white)
-![ROCm](https://img.shields.io/badge/ROCm-%238B0000.svg?style=for-the-badge&logo=amd&logoColor=white)
-![Intel OneAPI](https://img.shields.io/badge/Intel%20OneAPI-0071C5?style=for-the-badge&logo=intel&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white)
-![Make](https://img.shields.io/badge/Make-%23008FBA.svg?style=for-the-badge&logo=make&logoColor=white)
-
-### Tools & Platforms
+### Platforms
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![BSD](https://img.shields.io/badge/BSD-FF2400?style=for-the-badge&logo=bsd&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![AVC](https://img.shields.io/badge/AVC-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=assembler-0&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=assembler-0&theme=radical&hide_border=true&layout=compact" alt="Top Languages" />
-</div>
-
-## 🔥 Featured Projects
-
-<div align="center">
-  <a href="https://github.com/assembler-0/AVC">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=assembler-0&repo=AVC&theme=radical&hide_border=true" alt="Repo Card" />
-  </a>
-  <a href="https://github.com/assembler-0/VoidFrame">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=assembler-0&repo=VoidFrame&theme=radical&hide_border=true" alt="Repo Card" />
-  </a>
-  <a href="https://github.com/assembler-0/SIFT">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=assembler-0&repo=SIFT&theme=radical&hide_border=true" alt="Repo Card" />
-  </a>
-  <a href="https://github.com/assembler-0/RV96GC">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=assembler-0&repo=RV96GC&theme=radical&hide_border=true" alt="Repo Card" />
-  </a>
-  <a href="https://github.com/assembler-0/autocc">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=assembler-0&repo=autocc&theme=radical&hide_border=true" alt="Repo Card" />
-  </a>
-  <a href="https://github.com/assembler-0/AeroSync">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=assembler-0&repo=AeroSync&theme=radical&hide_border=true" alt="Repo Card" />
-  </a>
-</div>
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=assembler-0&theme=react-dark&hide_border=true" alt="Activity Graph" />
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=assembler-0&theme=radical&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-</div>
-
-## 💡 Random Dev Quote
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
-</div>
----
+![z/OS](https://img.shields.io/badge/z/OS-%233d3d3d.svg?style=for-the-badge&logo=ibm&logoColor=white)
+![z/VM](https://img.shields.io/badge/z/VM-%233d3d3d.svg?style=for-the-badge&logo=ibm&logoColor=white)
